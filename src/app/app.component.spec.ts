@@ -20,16 +20,18 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have as title 'AgenciasViajes'`, () => {
+  it(`should have as title 'GameZone'`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('AgenciasViajes');
+    expect(app.title).toEqual('GameZone');
   });
 
-  it('should render title', () => {
+  it('should render navigation links', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, AgenciasViajes');
+    const links = Array.from(compiled.querySelectorAll('nav a')).map((link) => link.textContent?.trim());
+
+    expect(links).toEqual(['Inicio', 'Juegos', 'Noticias', 'Contacto']);
   });
 });

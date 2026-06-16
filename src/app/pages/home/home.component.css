@@ -1,0 +1,43 @@
+.hero {
+  min-height: 360px;
+  display: grid;
+  align-items: center;
+  padding: 48px;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(17, 24, 39, 0.9), rgba(88, 28, 135, 0.35)),
+    url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1400&q=80') center/cover;
+}
+
+.hero div {
+  max-width: 620px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #5eead4;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 42px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 300px;
+    padding: 32px 22px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}

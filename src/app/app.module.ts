@@ -3,10 +3,18 @@ import { BrowserModule, provideClientHydration, withEventReplay } from '@angular
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { HomeComponent } from './pages/home/home.component';
+import { JuegosComponent } from './pages/juegos/juegos.component';
+import { NoticiasComponent } from './pages/noticias/noticias.component';
+import { ContactoComponent } from './pages/contacto/contacto.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    HomeComponent,
+    JuegosComponent,
+    NoticiasComponent,
+    ContactoComponent
   ],
   imports: [
     BrowserModule,

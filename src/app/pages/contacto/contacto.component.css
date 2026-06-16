@@ -1,0 +1,24 @@
+section {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+}
+
+h1 {
+  color: #7c3aed;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #4b5563;
+}
+
+a {
+  display: inline-block;
+  margin-top: 14px;
+  color: #0f766e;
+  font-weight: 700;
+}

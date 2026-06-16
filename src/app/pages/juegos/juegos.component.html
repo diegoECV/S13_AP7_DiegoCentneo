@@ -1,0 +1,12 @@
+<section>
+  <h1>Juegos</h1>
+  <p>Explora una seleccion de titulos destacados para diferentes plataformas.</p>
+
+  <div class="juegos">
+    <article *ngFor="let juego of juegos">
+      <span>{{ juego.plataforma }}</span>
+      <h2>{{ juego.nombre }}</h2>
+      <p>{{ juego.genero }}</p>
+    </article>
+  </div>
+</section>

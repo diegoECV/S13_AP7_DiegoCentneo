@@ -1,0 +1,47 @@
+section {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #7c3aed;
+  margin-bottom: 10px;
+}
+
+section > p {
+  color: #4b5563;
+  margin-bottom: 22px;
+}
+
+.juegos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+article {
+  padding: 22px;
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(88, 28, 135, 0.08);
+}
+
+span {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h2 {
+  margin: 0 0 8px;
+  color: #111827;
+}
+
+article p {
+  margin: 0;
+  color: #4b5563;
+}
